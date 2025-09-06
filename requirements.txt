@@ -1,0 +1,14 @@
+torch
+torchvision
+torchaudio
+diffusers
+accelerate
+deep-translator
+transformers
+gtts
+speechrecognition
+pyttsx3
+wikipedia
+requests
+yt-dlp
+pyaudio
